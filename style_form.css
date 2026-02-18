@@ -1,0 +1,31 @@
+
+
+form{
+    /*text-align: center;*/
+
+    margin: 50px 100px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.form_container{
+    text-align: left;
+    background-color: white;
+    margin: 0px 100px;
+    
+
+}
+
+
+select{
+    margin: 0px 150px;
+}
+
+label.form_container{
+    font: bold;
+    font-size: 16px;
+}
+
+label.form_container{
+    text-align: left;
+}

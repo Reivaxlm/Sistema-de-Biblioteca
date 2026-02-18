@@ -1,0 +1,41 @@
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    width: 100%;
+}
+
+th, td {
+	text-align: center;
+	padding: 5px;
+}
+
+tr:nth-child(even){background-color: #B0E0E6}
+
+th {
+	background-color: #87CEFA
+
+;
+	color: black;
+}
+
+.btn {
+padding: 0px; /*espacio alrededor texto*/
+background-color: rgb(139, 139, 139); /*color botón*/
+color: #ffffff; /*color texto*/
+text-decoration: none; /*decoración texto*/
+text-transform: uppercase; /*capitalización texto*/
+font-family: 'Helvetica', sans-serif; /*tipografía texto*/
+border-radius: 50px; /*bordes redondos*/
+width: 110px;
+
+margin: 0 auto;
+align-items: center;
+justify-content: center;
+display: flex;
+
+
+}
+
+.btn:hover {
+	background-color: rgb(116, 116, 116);
+}

@@ -1,0 +1,154 @@
+/* --- ESTILOS GENERALES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: url('../images/biblioteca.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.contenedor__todo {
+    width: 100%;
+    max-width: 850px;
+    position: relative;
+    margin: auto;
+}
+
+.caja__trasera {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(52, 97, 136, 0.8); /* Azul con transparencia */
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+}
+
+.caja__trasera div {
+    width: 100%;
+    padding: 40px;
+    color: white;
+    text-align: center;
+}
+
+.caja__trasera h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.caja__trasera button {
+    padding: 10px 40px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.caja__trasera button:hover {
+    background: white;
+    color: #346188;
+}
+
+/* --- CAJA DESLIZABLE (SLIDER) --- */
+.contenedor__login-register {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    height: 420px; /* Un poco más alta que la trasera */
+    background: white;
+    position: absolute;
+    top: -10px; /* Efecto de flotado */
+    left: 10px; /* Posición inicial (Login) */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    /* Animación elástica */
+    transition: left 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.contenedor__login-register form {
+    width: 100%;
+    transition: opacity 0.5s;
+}
+
+.contenedor__login-register h2 {
+    font-size: 30px;
+    text-align: center;
+    color: #346188;
+    margin-bottom: 20px;
+}
+
+.contenedor__login-register input {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    background: #f2f2f2;
+    font-size: 16px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.contenedor__login-register button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    border: none;
+    background: #346188;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.contenedor__login-register button:hover {
+    background: #264a6a;
+}
+
+/* Ocultar registro inicialmente */
+.formulario__register {
+    display: none;
+}
+/* --- ESTILO ESPECÍFICO PARA LOS BOTONES DE ENVÍO --- */
+
+.btn__enviar-formulario {
+    width: 100%; /* Ocupa todo el ancho del formulario */
+    padding: 12px;
+    margin-top: 30px;
+    border: none;
+    background-color: #346188 !important; /* Tu azul original */
+    color: white !important;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer;
+    transition: all 0.3s ease; /* Animación suave */
+    display: block;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn__enviar-formulario:hover {
+    background-color: #264a6a !important; /* Azul más oscuro al pasar el mouse */
+    transform: translateY(-2px); /* Se eleva un poquito */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn__enviar-formulario:active {
+    transform: translateY(0); /* Baja cuando haces clic */
+}

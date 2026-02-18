@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca - Acceso</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../PROYECTO_UNI2/Login/estilologin.css">
+</head>
+<body>
+    <main>
+        <div class="contenedor__todo">
+            <div class="caja__trasera">
+                <div class="caja__trasera-login">
+                    <h3>¿Ya tienes una cuenta?</h3>
+                    <p>Inicia sesión para entrar en la página</p>
+                    <button id="btn__iniciar-sesion">Iniciar Sesión</button>
+                </div>
+                <div class="caja__trasera-register">
+                    <h3>¿Aún no tienes una cuenta?</h3>
+                    <p>Regístrate para que puedas iniciar sesión</p>
+                    <button id="btn__registrarse">Regístrarse</button>
+                </div>
+            </div>
+
+            <div class="contenedor__login-register">
+                <form action="../PROYECTO_UNI2/Login/login.php" method="POST" class="formulario__login">
+                <h2>Iniciar Sesión</h2>
+                <input type="text" placeholder="Usuario" name="nombre_usuario" required>
+                <input type="password" placeholder="Contraseña" name="clave" required>
+                    <button type="submit" class="btn__form-enviar">Entrar</button>
+                    </form>
+
+                <form action="../PROYECTO_UNI2/Login/register.php" method="POST" class="formulario__register">
+                    <h2>Regístrarse</h2>
+                    <input type="text" placeholder="Nombre completo" name="nombre_usuario" required>
+                    <input type="text" placeholder="Cédula" name="cedula_usuario" required>
+                    <input type="password" placeholder="Contraseña" name="clave1" required>
+                    <input type="password" placeholder="Confirmar Contraseña" name="clave2" required>
+                    <button type="submit" class="btn__enviar-formulario">Registrar</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Lógica de desplazamiento mejorada
+        const btnIniciarSesion = document.getElementById("btn__iniciar-sesion");
+        const btnRegistrarse = document.getElementById("btn__registrarse");
+        const contenedorLoginRegister = document.querySelector(".contenedor__login-register");
+        const formularioLogin = document.querySelector(".formulario__login");
+        const formularioRegister = document.querySelector(".formulario__register");
+
+        btnRegistrarse.addEventListener("click", () => {
+            contenedorLoginRegister.style.left = "410px"; // Se mueve a la derecha
+            formularioRegister.style.opacity = "1";
+            formularioLogin.style.opacity = "0";
+            formularioRegister.style.display = "block";
+            formularioLogin.style.display = "none";
+        });
+
+        btnIniciarSesion.addEventListener("click", () => {
+            contenedorLoginRegister.style.left = "10px"; // Vuelve a la izquierda
+            formularioRegister.style.opacity = "0";
+            formularioLogin.style.opacity = "1";
+            formularioRegister.style.display = "none";
+            formularioLogin.style.display = "block";
+        });
+    </script>
+</body>
+</html>
